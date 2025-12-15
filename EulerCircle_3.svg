@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="180mm" height="165mm" viewBox="0 0 180 165" version="1.1" xmlns="http://www.w3.org/2000/svg">
 <title>GCLCOutputFigure</title>
+<rect fill="#FFFFFF" stroke="#000000" stroke-width="0" x="0.00" y="0.00" width="180.00" height="165.00"/>
 
 <!-- Drawing segment A B -->
 <line x1="40.40" y1="115.00" x2="94.60" y2="115.00" style="stroke:#000000; stroke-width:0.16"/>
@@ -37,7 +38,7 @@
 
 <!-- Marking point F by circle -->
 <circle cx="40.00" cy="80.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
-<text x="40.70" y="80.70" style="font-size:2.81pt; font-style:italic; fill:#000000" dy="2.811951">F</text>
+<text x="39.30" y="79.30" style="font-size:2.81pt; font-style:italic; fill:#000000" text-anchor="end">F</text>
 
 <!-- Marking point Ha by circle -->
 <circle cx="71.71" cy="65.18" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
@@ -45,15 +46,15 @@
 
 <!-- Marking point Hb by circle -->
 <circle cx="40.00" cy="115.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
-<text x="40.70" y="114.30" style="font-size:2.81pt; font-style:italic; fill:#000000" >Hb</text>
+<text x="39.30" y="114.30" style="font-size:2.81pt; font-style:italic; fill:#000000" text-anchor="end">Hb</text>
 
 <!-- Marking point Hc by circle -->
 <circle cx="40.00" cy="115.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
-<text x="39.30" y="114.30" style="font-size:2.81pt; font-style:italic; fill:#000000" text-anchor="end">Hc</text>
+<text x="40.70" y="115.70" style="font-size:2.81pt; font-style:italic; fill:#000000" dy="2.811951">Hc</text>
 
 <!-- Marking point Ma by circle -->
 <circle cx="40.00" cy="115.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
-<text x="40.70" y="115.70" style="font-size:2.81pt; font-style:italic; fill:#000000" dy="2.811951">Ma</text>
+<text x="40.70" y="114.30" style="font-size:2.81pt; font-style:italic; fill:#000000" >Ma</text>
 
 <!-- Marking point Mb by circle -->
 <circle cx="95.00" cy="115.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
@@ -61,7 +62,7 @@
 
 <!-- Marking point Mc by circle -->
 <circle cx="40.00" cy="80.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
-<text x="39.30" y="79.30" style="font-size:2.81pt; font-style:italic; fill:#000000" text-anchor="end">Mc</text>
+<text x="40.70" y="80.70" style="font-size:2.81pt; font-style:italic; fill:#000000" dy="2.811951">Mc</text>
 
 <!-- Marking point O by circle -->
 <circle cx="95.00" cy="80.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
