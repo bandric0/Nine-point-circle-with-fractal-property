@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="180mm" height="165mm" viewBox="0 0 180 165" version="1.1" xmlns="http://www.w3.org/2000/svg">
+<title>GCLCOutputFigure</title>
+
+<!-- Drawing segment A B -->
+<line x1="40.40" y1="115.00" x2="69.60" y2="115.00" style="stroke:#000000; stroke-width:0.16"/>
+<line x1="70.40" y1="115.00" x2="94.60" y2="115.00" style="stroke:#000000; stroke-width:0.16"/>
+<line x1="95.40" y1="115.00" x2="149.60" y2="115.00" style="stroke:#000000; stroke-width:0.16"/>
+
+<!-- Drawing segment B C -->
+<line x1="149.63" y1="114.86" x2="110.37" y2="100.14" style="stroke:#000000; stroke-width:0.16"/>
+<line x1="109.63" y1="99.86" x2="70.37" y2="85.14" style="stroke:#000000; stroke-width:0.16"/>
+
+<!-- Drawing segment C A -->
+<line x1="69.72" y1="85.28" x2="55.28" y2="99.72" style="stroke:#000000; stroke-width:0.16"/>
+<line x1="54.72" y1="100.28" x2="40.28" y2="114.72" style="stroke:#000000; stroke-width:0.16"/>
+
+<!-- Marking point A by circle -->
+<circle cx="40.00" cy="115.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
+<text x="39.30" y="115.70" style="font-size:2.81pt; font-style:italic; fill:#000000" text-anchor="end" dy="2.811951">A</text>
+
+<!-- Marking point B by circle -->
+<circle cx="150.00" cy="115.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
+<text x="150.70" y="115.70" style="font-size:2.81pt; font-style:italic; fill:#000000" dy="2.811951">B</text>
+
+<!-- Marking point C by circle -->
+<circle cx="70.00" cy="85.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
+<text x="69.30" y="84.30" style="font-size:2.81pt; font-style:italic; fill:#000000" text-anchor="end">C</text>
+
+<!-- Marking point D by circle -->
+<circle cx="95.00" cy="115.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
+<text x="95.70" y="115.70" style="font-size:2.81pt; font-style:italic; fill:#000000" dy="2.811951">D</text>
+
+<!-- Marking point E by circle -->
+<circle cx="110.00" cy="100.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
+<text x="110.70" y="99.30" style="font-size:2.81pt; font-style:italic; fill:#000000" >E</text>
+
+<!-- Marking point F by circle -->
+<circle cx="55.00" cy="100.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
+<text x="54.30" y="99.30" style="font-size:2.81pt; font-style:italic; fill:#000000" text-anchor="end">F</text>
+
+<!-- Marking point H by circle -->
+<circle cx="70.00" cy="35.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
+<text x="69.30" y="34.30" style="font-size:2.81pt; font-style:italic; fill:#000000" text-anchor="end">H</text>
+
+<!-- Marking point Ha by circle -->
+<circle cx="53.56" cy="78.84" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
+<text x="54.26" y="78.14" style="font-size:2.81pt; font-style:italic; fill:#000000" >Ha</text>
+
+<!-- Marking point Hb by circle -->
+<circle cx="95.00" cy="60.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
+<text x="94.30" y="59.30" style="font-size:2.81pt; font-style:italic; fill:#000000" text-anchor="end">Hb</text>
+
+<!-- Marking point Hc by circle -->
+<circle cx="70.00" cy="115.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
+<text x="69.30" y="115.70" style="font-size:2.81pt; font-style:italic; fill:#000000" text-anchor="end" dy="2.811951">Hc</text>
+
+<!-- Marking point Ma by circle -->
+<circle cx="55.00" cy="75.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
+<text x="54.30" y="75.70" style="font-size:2.81pt; font-style:italic; fill:#000000" text-anchor="end" dy="2.811951">Ma</text>
+
+<!-- Marking point Mb by circle -->
+<circle cx="110.00" cy="75.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
+<text x="110.70" y="75.70" style="font-size:2.81pt; font-style:italic; fill:#000000" dy="2.811951">Mb</text>
+
+<!-- Marking point Mc by circle -->
+<circle cx="70.00" cy="60.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
+<text x="69.30" y="59.30" style="font-size:2.81pt; font-style:italic; fill:#000000" text-anchor="end">Mc</text>
+
+<!-- Marking point O by circle -->
+<circle cx="95.00" cy="140.00" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
+<text x="94.30" y="139.30" style="font-size:2.81pt; font-style:italic; fill:#000000" text-anchor="end">O</text>
+
+<!-- Marking point N by circle -->
+<circle cx="82.50" cy="87.50" r="0.40" fill="none" stroke="#000000" stroke-width="0.16"/>
+<text x="81.80" y="86.80" style="font-size:2.81pt; font-style:italic; fill:#000000" text-anchor="end">N</text>
+
+<!-- Drawing circle k -->
+<path d="M112.71,87.50  a30.21,30.21 0 0,0 -2.54,-12.13" fill="none" stroke="#000000" stroke-width="0.16"/>
+<path d="M109.83,74.64  a30.21,30.21 0 0,0 -14.47,-14.47" fill="none" stroke="#000000" stroke-width="0.16"/>
+<path d="M94.63,59.84  a30.21,30.21 0 0,0 -24.27,0.00" fill="none" stroke="#000000" stroke-width="0.16"/>
+<path d="M69.64,60.17  a30.21,30.21 0 0,0 -14.47,14.47" fill="none" stroke="#000000" stroke-width="0.16"/>
+<path d="M54.84,75.37  a30.21,30.21 0 0,0 -1.16,3.09" fill="none" stroke="#000000" stroke-width="0.16"/>
+<path d="M53.45,79.22  a30.21,30.21 0 0,0 1.39,20.42" fill="none" stroke="#000000" stroke-width="0.16"/>
+<path d="M55.17,100.36  a30.21,30.21 0 0,0 14.47,14.47" fill="none" stroke="#000000" stroke-width="0.16"/>
+<path d="M70.37,115.16  a30.21,30.21 0 0,0 24.27,0.00" fill="none" stroke="#000000" stroke-width="0.16"/>
+<path d="M95.36,114.83  a30.21,30.21 0 0,0 14.47,-14.47" fill="none" stroke="#000000" stroke-width="0.16"/>
+<path d="M110.16,99.63  a30.21,30.21 0 0,0 2.54,-12.13" fill="none" stroke="#000000" stroke-width="0.16"/>
+</svg>
