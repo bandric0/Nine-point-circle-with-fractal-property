@@ -1,0 +1,274 @@
+dim 180 165
+background 5 135 38
+
+procedure ColorBackground1 {} {
+    number r 0
+    linethickness 1.5
+
+    while {r<=300}
+    {
+        expression c {255-2*r}
+
+        color c c 255
+
+        point O 100 90
+        expression r1 {100+r}
+        point A r1 90
+        drawcircle O A
+
+        expression r {r+1}
+    }
+    linethickness 0.16
+}
+
+procedure ColorBackground2 {} {
+    number i 0
+    linethickness 1.5
+
+    while {i<=400}
+    {
+        expression r {200-i/2}
+        expression g {i/4}
+        expression b {100+i/3}
+
+        color r g b
+
+        point A 0 i
+        point B i 0
+        drawsegment A B
+
+        expression i {i+1}
+    }
+    linethickness 0.16
+}
+
+procedure ColorCircle {k rc gc bc} {
+    color rc gc bc 
+    fillcircle k
+    color 0 0 0
+    drawcircle k
+}
+
+procedure TangentTriangleIntersect {A b c Ma N A1 A2} {
+    line MaN Ma N
+    perpendicular l Ma MaN
+
+    % Tacke preseka (tacke za nove trouglove)
+    intersec A1 l b
+    intersec A2 l c
+}
+
+% Crta Ojlerov krug i oznacava sve tacke 
+procedure EulerCircle {A B C} {
+    drawsegment A B
+    drawsegment B C
+    drawsegment C A
+
+    cmark_lb A
+    cmark_rb B
+    cmark_lt C
+
+    % Sredine stranica
+    midpoint D A B
+    midpoint E B C
+    midpoint F C A
+
+    cmark_rb D
+    cmark_rt E
+    cmark_lt F
+
+    % Prave stranica
+    line a B C
+    line b C A
+    line c A B
+
+    % Visine
+    perpendicular ha A a
+    perpendicular hb B b
+    perpendicular hc C c
+
+    % Ortocentar
+    intersec H ha hb
+    cmark_lt H
+
+    % Podnožja visina
+    intersec Ha ha a
+    intersec Hb hb b
+    intersec Hc hc c
+
+    cmark_rt Ha
+    cmark_lt Hb
+    cmark_lb Hc
+
+    % Sredine (teme – ortocentar)
+    midpoint Ma A H
+    midpoint Mb B H
+    midpoint Mc C H
+
+    cmark_lb Ma
+    cmark_rb Mb
+    cmark_lt Mc
+
+    % Centar opisanog kruga (O)
+    perpendicular pAB D c
+    perpendicular pAC F b
+
+    intersec O pAB pAC
+    cmark_lt O
+
+    % Centar Ojlerovog kruga
+    % N = sredina OH
+    midpoint N O H
+    cmark_lt N
+
+    % Ojlerov (Nine-point) krug
+    circle k N D
+    drawcircle k
+}
+
+procedure EulerCircleFractal1 {A B C rc gc bc iter} {
+    % Sredine stranica
+    midpoint D A B
+    midpoint E B C
+    midpoint F C A
+
+    % Prave stranica
+    line a B C
+    line b C A
+    line c A B
+
+    % Visine
+    perpendicular ha A a
+    perpendicular hb B b
+    perpendicular hc C c
+
+    % Ortocentar
+    intersec H ha hb
+    
+    % Podnožja visina
+    intersec Ha ha a
+    intersec Hb hb b
+    intersec Hc hc c
+
+    % Sredine (teme – ortocentar)
+    midpoint Ma A H
+    midpoint Mb B H
+    midpoint Mc C H
+
+    % Centar opisanog kruga (O)
+    perpendicular pAB D c
+    perpendicular pAC F b
+
+    intersec O pAB pAC
+
+    % Centar Ojlerovog kruga
+    % N = sredina OH
+    midpoint N O H
+    
+    % Ojlerov krug
+    circle k N D
+    call ColorCircle {k rc gc bc}
+
+    % Ponovno pozivanje za pod trouglove
+    if_then_else {0<iter}
+    {
+        point A1 0 0
+        point A2 0 0 
+        point B1 0 0 
+        point B2 0 0 
+        point C1 0 0 
+        point C2 0 0 
+
+        call TangentTriangleIntersect {A b c Ma N A1 A2}
+        call TangentTriangleIntersect {B c a Mb N B1 B2}
+        call TangentTriangleIntersect {C a b Mc N C1 C2}
+
+        expression iterA {iter-1}
+        expression iterB {iter-1}
+        expression iterC {iter-1}
+
+        expression new_gc {gc-25}
+        expression new_rc {rc+50}
+        expression new_bc {bc-25}
+
+        call EulerCircleFractal1 {A A1 A2 new_rc gc bc iterA}
+        call EulerCircleFractal1 {B B1 B2 rc new_gc bc iterB}
+        call EulerCircleFractal1 {C C1 C2 rc gc new_bc iterC}
+    }
+    {}
+    
+}
+
+procedure EulerCircleFractal2 {A B C rc gc bc iter} {
+    % Sredine stranica
+    midpoint D A B
+    midpoint E B C
+    midpoint F C A
+
+    % Prave stranica
+    line a B C
+    line b C A
+    line c A B
+
+    % Visine
+    perpendicular ha A a
+    perpendicular hb B b
+    perpendicular hc C c
+
+    % Ortocentar
+    intersec H ha hb
+
+    % Podnožja visina
+    intersec Ha ha a
+    intersec Hb hb b
+    intersec Hc hc c
+
+    % Sredine (teme – ortocentar)
+    midpoint Ma A H
+    midpoint Mb B H
+    midpoint Mc C H
+
+    % Centar opisanog kruga (O)
+    perpendicular pAB D c
+    perpendicular pAC F b
+
+    intersec O pAB pAC
+
+    % Centar Ojlerovog kruga
+    % N = sredina OH
+    midpoint N O H
+    
+    % Ojlerov krug
+    circle k N D
+    call ColorCircle {k rc gc bc}
+
+    % Ponovno pozivanje za pod trouglove
+    if_then_else {0<iter} 
+    {
+        expression iterA {iter-1}
+        expression iterB {iter-1}
+        expression iterC {iter-1}
+
+        expression new_gc {gc-30}
+        expression new_rc {rc+25}
+
+        midpoint AB Hc D
+        midpoint BC Ha E
+        midpoint CA Hb F
+
+
+        call EulerCircleFractal2 {A AB CA new_rc new_gc bc iterA}
+        call EulerCircleFractal2 {B BC AB new_rc new_gc bc iterB}
+        call EulerCircleFractal2 {C CA BC new_rc new_gc bc iterC}
+    }
+    {}
+    
+}
+
+point A 40 50
+point B 150 50
+point C 70 80
+
+call ColorBackground1 {}
+call EulerCircleFractal1 {A B C 0 255 255 5}
+call EulerCircle {A B C}
